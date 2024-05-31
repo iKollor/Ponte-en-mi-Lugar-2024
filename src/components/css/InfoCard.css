@@ -1,0 +1,136 @@
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.card {
+  position: relative;
+  transition: all 0.5s ease;
+  height: 100px;
+  margin-bottom: 70px;
+  margin-top: 70px;
+}
+.card.active {
+  height: 450px;
+}
+
+.card .card-info {
+  position: relative;
+  width: 400px;
+  min-height: 150px;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  padding: 60px 40px 30px;
+  border-radius: 10px;
+}
+
+.card .imgBx {
+  position: absolute;
+  top: 0;
+  transform: translateY(-50%);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 6px solid white;
+  overflow: hidden;
+  transition: all 0.5s ease;
+  z-index: 10;
+  background-color: var(--bg-color);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card .imgBx svg {
+  font-size: 50px;
+}
+
+.card .card-info .content {
+  position: relative;
+  text-align: center;
+}
+.card .card-info .content h2 {
+  color: white;
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.card .card-info .toggle {
+  position: absolute;
+  bottom: 0;
+  width: 120px;
+  padding: 5px 15px;
+  background-color: var(--bg-color);
+  border-radius: 30px;
+  transform: translateY(50%);
+  border: 6px solid white;
+  text-align: center;
+  cursor: pointer;
+  color: white;
+  transition: all 0.5s ease;
+  z-index: 10;
+}
+
+.card .card-info .toggle:hover {
+  background-color: var(--bg-color-hover2);
+}
+
+.card.active .card-info .toggle {
+  background-color: var(--bg-color-hover2);
+}
+
+.toggle .icon-toggle {
+  font-size: 30px;
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.card.active .icon-toggle {
+  transform: rotate(180deg);
+}
+
+.card .text {
+  position: relative;
+  top: 30px;
+  width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.5s ease;
+}
+
+.card.active .text {
+  max-height: 450px;
+  margin-bottom: 50px;
+}
+
+.card .text p {
+  color: white;
+  font-size: 1em;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .card .card-info {
+    width: 300px;
+  }
+}
+
+@media (max-width: 300px) {
+  .card .card-info {
+    width: 250px;
+  }
+}

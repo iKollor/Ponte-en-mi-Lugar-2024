@@ -1,0 +1,102 @@
+.bg-container {
+    height: 100vh;
+    height: 100svh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bg-video {
+    background-color: var(--bg-color);
+    z-index: -1;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+.bg-video-overlay {
+    top: 0;
+    left: 0;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+}
+
+.bg-video-content {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.bg-text {
+    color: white;
+    text-align: left;
+    font-size: 2rem;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+}
+
+.text-primary {
+    font-weight: 400;
+    margin-bottom: 0;
+    line-height: 10px;
+}
+
+.text-secundary {
+    font-weight: 800;
+}
+
+.bg-container .bg-text .sign-in-container {
+    margin-top: 20px;
+}
+
+.bg-container .bg-text .sign-in-container .sign-in {
+    font-size: 20px;
+}
+
+.bg-container .bg-text .sign-in-container:hover .sign-in {
+    font-size: 22px;
+    letter-spacing: 0.2rem;
+}
+
+.bg-text .text-container p {
+    font-size: 2.4vh;
+    max-width: 500px;
+}
+
+@media (max-width: 768px) {
+    .bg-text {
+        font-size: 1.5rem;
+        width: 100%;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .bg-text .text-container {
+        width: 80%;
+        text-align: center;
+    }
+    .bg-container .bg-text .sign-in-container .sign-in {
+        font-size: 1rem;
+    }
+    .bg-container .bg-text .sign-in-container:hover .sign-in {
+        font-size: calc(1rem + 1px);
+    }
+}
+
+@media (max-width: 568px) {
+    .bg-text .text-container {
+        font-size: 1rem;
+    }
+    .bg-text .text-container p {
+        font-size: 0.7rem;
+    }
+}

@@ -1,0 +1,224 @@
+@import "../../root.css";
+
+.about {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.info {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 50px;
+}
+.info-item {
+  width: 30%;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-content: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  justify-items: center;
+}
+
+.vermapa {
+  color: white;
+  background-color: var(--bg-color);
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.vermapa:hover {
+  background-color: var(--bg-color-hover2);
+  transition: all 300ms ease;
+}
+
+.left,
+.right,
+.center {
+  height: 100vh;
+  padding: 150px 0;
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+.left h1,
+.right h1,
+.center h1 {
+  font-size: 4em;
+  color: var(--text-color-init);
+}
+
+.left p,
+.right p,
+.center p {
+  font-size: 20px;
+}
+
+.info-item p {
+  z-index: -1;
+  font-size: 2vh;
+  margin-top: 10px;
+  transition: all 300ms ease;
+  transform: scale(1) translateY(-100px);
+  opacity: 0;
+}
+
+.info-item .fa-solid:hover ~ p {
+  opacity: 1;
+  font-weight: 700;
+  color: var(--bg-color-hover2);
+  transform: scale(1) translateY(0);
+}
+
+.left {
+  text-align: left;
+}
+
+.right {
+  text-align: right;
+}
+
+.center {
+  text-align: center;
+  flex-direction: column;
+}
+
+.about .fa-solid {
+  transition: all 300ms ease;
+}
+
+.info-item .fa-solid {
+  font-size: calc(4em + 3vw);
+  cursor: pointer;
+}
+
+.about .fa-solid:hover {
+  color: var(--bg-color-hover2);
+  font-size: calc(4em + 6vw);
+}
+
+.left,
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+.right .text-container,
+.left .text-container {
+  width: 50%;
+}
+
+.img-container {
+  width: 50%;
+}
+
+.center .sign-in-container {
+  background-color: var(--bg-color);
+  padding: 20px;
+}
+
+.center .sign-in-container:hover {
+  background-color: var(--bg-color-hover2);
+}
+
+.center .sign-in-container .sign-in {
+  font-size: 20px;
+  color: white;
+}
+
+.center .sign-in-container:hover .sign-in {
+  font-size: 22px;
+  letter-spacing: 0.2rem;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@media (max-width: 950px) {
+  .left h1,
+  .right h1 {
+    font-size: 3em;
+  }
+  .left p,
+  .right p {
+    font-size: 16px;
+  }
+  .logos {
+    width: 80%;
+  }
+  .logos img {
+    margin-bottom: 20px;
+  }
+  .img-container {
+    width: 100%;
+  }
+}
+
+@media (max-width: 750px) {
+  .left {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .right {
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .left .img-container,
+  .right .img-container {
+    margin-bottom: 50px;
+    margin-top: 100px;
+  }
+  .right .text-container,
+  .left .text-container {
+    width: 80%;
+  }
+}
+
+@media (max-width: 500px) {
+  .left,
+  .right {
+    margin: auto;
+    font-size: 0.8rem;
+    width: 100%;
+    height: 100vh;
+    margin-top: 100px;
+    margin-bottom: 100px;
+  }
+
+  .center {
+    margin-top: 100px;
+  }
+  .center h1 {
+    line-height: 1.2em;
+  }
+
+  .info-item {
+    padding: 0;
+  }
+}
+
+.center-last {
+  text-align: center;
+  font-size: 1.5em;
+  width: 80%;
+  margin: auto;
+  height: fit-content;
+  margin-bottom: 100px;
+}

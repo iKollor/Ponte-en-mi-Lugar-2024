@@ -1,0 +1,45 @@
+:root {
+    --bg-color: #29abe2;
+    --bg-color-hover2: #38c79c;
+    --bg-color-hover: black;
+    --text-color-white: rgba(255, 255, 255, 0.6);
+    --text-color-init: #29abe2;
+    --text-color-hover: white;
+    --transition-speed: 300ms;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.divider {
+    background-color: white;
+    height: 2px;
+    width: 100%;
+    margin-top: 13px;
+    margin-bottom: 10px;
+}
+
+.custom-shape-divider-bottom-1686057732 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1686057732 svg {
+    position: relative;
+    display: block;
+    width: calc(114% + 1.3px);
+    height: 76px;
+}
+
+.custom-shape-divider-bottom-1686057732 .shape-fill {
+    fill: white;
+}
+
+.custom-shape-divider-bottom-1686057732 .blue {
+    fill: var(--bg-color);
+}
