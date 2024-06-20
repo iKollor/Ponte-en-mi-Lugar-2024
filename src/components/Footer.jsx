@@ -2,7 +2,6 @@ import "./css/Footer.css";
 import logoAcnur from "../assets/logos/logo_acnur.svg";
 import logoCDH from "../assets/logos/logo_cdh.svg";
 import logoTerra from "../assets/logos/logo_terranueva.svg";
-import logoCoopi from "../assets/logos/logo_coopi.svg";
 
 function Footer() {
     return (
@@ -12,26 +11,6 @@ function Footer() {
                     <section className="social-media">
                         <h1>Organizaciones</h1>
                         <div className="logos">
-                            <div className="cdh">
-                                <label htmlFor="socialCDH">
-                                    <img src={logoCDH} alt="cdh" className="logo" />
-                                </label>
-                                <input className="checkbox" type="checkbox" name="socialCDH" id="socialCDH" />
-                                <div className="social-media-container">
-                                    <a href="https://www.facebook.com/CDHGuayaquil" target="_blank" rel="noreferrer">
-                                        <i className="fa-brands fa-facebook"></i>
-                                    </a>
-                                    <a href="https://www.instagram.com/cdh.gye" target="_blank" rel="noreferrer">
-                                        <i className="fa-brands fa-instagram"></i>
-                                    </a>
-                                    <a href="https://twitter.com/CDHGYE" target="_blank" rel="noreferrer">
-                                        <i className="fa-brands fa-twitter"></i>
-                                    </a>
-                                    <a href="https://www.cdh.org.ec/" target="_blank" rel="noreferrer">
-                                        <i className="fa-solid fa-globe"></i>
-                                    </a>
-                                </div>
-                            </div>
                             <div className="acnur">
                                 <label htmlFor="socialAcnur">
                                     <img src={logoAcnur} alt="acnur" className="logo" />
@@ -52,6 +31,27 @@ function Footer() {
                                     </a>
                                 </div>
                             </div>
+                            <div className="cdh">
+                                <label htmlFor="socialCDH">
+                                    <img src={logoCDH} alt="cdh" className="logo" />
+                                </label>
+                                <input className="checkbox" type="checkbox" name="socialCDH" id="socialCDH" />
+                                <div className="social-media-container">
+                                    <a href="https://www.facebook.com/CDHGuayaquil" target="_blank" rel="noreferrer">
+                                        <i className="fa-brands fa-facebook"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/cdh.gye" target="_blank" rel="noreferrer">
+                                        <i className="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="https://twitter.com/CDHGYE" target="_blank" rel="noreferrer">
+                                        <i className="fa-brands fa-twitter"></i>
+                                    </a>
+                                    <a href="https://www.cdh.org.ec/" target="_blank" rel="noreferrer">
+                                        <i className="fa-solid fa-globe"></i>
+                                    </a>
+                                </div>
+                            </div>
+
                             <div className="terranueva">
                                 <label htmlFor="socialTerra">
                                     <img src={logoTerra} alt="terranueva" className="logo" />

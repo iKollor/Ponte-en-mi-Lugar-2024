@@ -66,9 +66,9 @@ function About() {
                         <p>El Día Mundial del Refugiado es un día internacional designado por las Naciones Unidas para honrar a los refugiados de todo el mundo. Se celebra cada año el 20 de junio para destacar la fuerza y el valor de las personas que se han visto obligadas a huir de su país de origen debido a conflictos o persecuciones.</p>
                     </div>
                 </div>
-                <div className="right" id="dia-mundial-2023">
+                <div className="right" id="dia-mundial-2024">
                     <div className="text-container">
-                        <h1>Día Mundial del Refugiado 2023</h1>
+                        <h1>Día Mundial del Refugiado 2024</h1>
                         <p>
                             <u>
                                 <b>&quot;ESPERANZA LEJOS DEL HOGAR.</b>
@@ -76,7 +76,7 @@ function About() {
                                 Por un mundo inclusivo con las personas refugiadas&quot;.
                             </u>
                             <br />
-                            El Día Mundial del Refugiado de 2023 se centra en el poder de la inclusión y en las soluciones en favor de las personas refugiadas. Podemos hacer mucho más para reavivar la esperanza de las personas refugiadas y para ofrecerles más oportunidades mientras estén lejos de su hogar.
+                            El Día Mundial del Refugiado de 2024 se centra en el poder de la inclusión y en las soluciones en favor de las personas refugiadas. Podemos hacer mucho más para reavivar la esperanza de las personas refugiadas y para ofrecerles más oportunidades mientras estén lejos de su hogar.
                         </p>
                     </div>
                     <div className="img-container">
