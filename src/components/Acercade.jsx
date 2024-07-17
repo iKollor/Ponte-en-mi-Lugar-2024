@@ -45,13 +45,10 @@ function Acercade() {
             <section className="section-container">
                 <div className="seccion">
                     <div className="section-title">
-                        <h1>ESPERANZA LEJOS DEL HOGAR</h1>
-                        <h3>Por un mundo inclusivo con las personas refugiadas</h3>
+                        <h1>UN MUNDO POSIBLE</h1>
+                        <h3>¡Junto a ti!</h3>
                     </div>
-                    <p>
-                        Podemos hacer mucho más para reavivar la esperanza de las personas refugiadas y para ofrecerles más oportunidades mientras estén lejos de su hogar. Incluirlas en las comunidades que les dieron acogida tras huir de conflictos y persecuciones es una vía eficaz para brindarles apoyo en la reconstrucción de sus vidas y para facilitarles que retribuyan a los países que les dieron la bienvenida. Asimismo, es la mejor forma de prepararlas para volver a casa y reconstruir sus países cuando las condiciones les permitan hacerlo de manera voluntaria y segura, o bien para que
-                        prosperen en otro país en caso de ser reasentadas. Asumamos el compromiso de incluir a las personas refugiadas en nuestras escuelas, lugares de trabajo, sistemas de salud y otros espacios.
-                    </p>
+                    <p>En contexto en el que crecen los conflictos, la violencia, la desigualdad, el rechazo, y el desplazamiento, todos y todas podemos aportar a crear un mundo más abierto, solidario y seguro para la humanidad entera. Las personas forzadas a desplazarse tienen la habilidad de contribuir a sus comunidades de acogida si tienen la oportunidad de encontrar estabilidad y acceder a sus derechos, incluyendo ideas, innovación, cultura, desarrollo.</p>
                 </div>
                 <div className="seccion">
                     <div className="card-container">
@@ -64,27 +61,22 @@ function Acercade() {
                 <div className="seccion">
                     <div className="q&a">
                         <h1>¿A qué nos referimos al hablar de soluciones?</h1>
-                        <p>Tras haber llegado a un lugar seguro en otro país, gran parte de las personas refugiadas quedan en un limbo. Para que puedan volver a casa en condiciones seguras es necesario que reine la paz y que no haya guerras. También requieren más oportunidades de reasentamiento en un tercer país, así como libertad y espacios para prosperar en las comunidades que les han dado acogida. La inclusión es clave, desde el inicio, en todas estas soluciones.</p>
+                        <p>
+                            Nadie elige convertirse en persona refugiada. Pero cuando los conflictos, la violencia, el cambio climático, los desastres naturales y la persecución abundan, huir es, a menudo, cuestión de vida o muerte. Y aún tras salvar sus vidas y llegar a otro país o comunidad, las personas forzadas a desplazarse permanecen en limbo durante años, añorando hallar una solución a su situación: integrarse en la comunidad que le abrió las puertas; regresar a su hogar si su vida no corriera peligro; o encontrar otro país que le reciba en condición de refugiado cuando no puede
+                            integrarse en el país de acogida. Al final, en cualquiera de los casos, la solidaridad es clave, porque el precio de la inclusión es mucho menor que el de la exclusión.
+                        </p>
                     </div>
                     <div className="q&a">
                         <h1>¿A qué nos referimos al hablar de inclusión?</h1>
                         <p>Sin importar cuánto tiempo permanezcan en el exilio, las personas refugiadas desean salir adelante; para ello, necesitan recibir educación, sostener a sus familias y forjar amistades con quienes las rodean. Acciones como estas se traducen en esperanza y habilidades. Las personas refugiadas no quieren subvenciones, sino oportunidades, pues desean ser autosuficientes y aprovechar sus talentos y pasiones para retribuir a las comunidades que les han dado acogida.</p>
                     </div>
                     <div className="q&a">
-                        <h1>¿A qué nos referimos al hablar de esperanza?</h1>
-                        <p>Añorar la esperanza no es un deseo ocioso, sino que habla de un sentido de transformación que depende de la acción. Las personas refugiadas se llenan de esperanza cuando sienten que tienen el poder de tomar las riendas de sus vidas.</p>
+                        <h1>¿A qué nos referimos cuando hablamos de solidaridad?</h1>
+                        <p>
+                            Cualquier persona, por circunstancias fuera de su control, puede verse obligada a huir de su hogar para escapar de la violencia, conflictos o la persecución. En estas circunstancias, la empatía y la solidaridad pueden salvar vidas. Además, puede hacer la diferencia para que estas personas puedan iniciar de nuevo rápidamente, integrarse en sus comunidades y aportarle al motor socioeconómico del país. Y es que las personas refugiadas y otras desplazadas por la fuerza no quieren subvenciones o donativos; quieren la oportunidad de empezar de nuevo. Así, cuando las
+                            personas refugiadas tienen la oportunidad de sentirse incluidas y ser independientes, contribuyen a crear comunidades más seguras, resilientes y unidas.
+                        </p>
                     </div>
-                </div>
-                <div className="seccion">
-                    <h1>¿Qué obstáculos debemos superar?</h1>
-                    <p>
-                        Las personas refugiadas se topan con barreras que les impiden participar en espacios sociales, económicos y políticos de las comunidades que les han dado acogida, sobre todo cuando varían su cultura, su religión o su origen étnico. Estos obstáculos pueden materializarse en forma de racismo, xenofobia o competencia por empleos o recursos naturales. Los países y las comunidades de acogida necesitan contar con más apoyos e inversiones para aliviar las tensiones y garantizar la inclusión de las personas refugiadas. Además, hace falta la voluntad política para reinstaurar la
-                        paz y encontrar más soluciones en favor de todas ellas; esto impide que un gran número de personas refugiadas pueda volver a casa.
-                    </p>
-                </div>
-                <div className="seccion">
-                    <h1>¿A dónde queremos llegar?</h1>
-                    <p>La exclusión es mucho más costosa que la inclusión. Las personas refugiadas no quieren subvenciones, sino oportunidades. También quieren impulsar la economía y hacer contribuciones positivas. De hecho, muchas de ellas no solo tienen ideas creativas, sino también la energía y el deseo de convertirse en agentes económicos activos, capaces de sostenerse por cuenta propia, al tiempo que alimentan la economía del país que les ha dado acogida. Solo hace falta darles la oportunidad.</p>
                 </div>
             </section>
             <Footer />

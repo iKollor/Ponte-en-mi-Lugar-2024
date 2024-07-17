@@ -3,7 +3,7 @@ import running from "../assets/Running.svg";
 import refugiado from "../assets/Refugiado.svg";
 import calendar from "../assets/Calendar.svg";
 import travel from "../assets/Travel.svg";
-import world from "../assets/World.svg";
+import mundoPosible from "../assets/logos/mundoposible.svg";
 
 function About() {
     return (
@@ -39,66 +39,55 @@ function About() {
                         </a>
                     </div>
                 </div>
+                <h1 className="TITLE">¿CÓMO SE CONSTRUYE UN MUNDO POSIBLE?</h1>
+                <img src={mundoPosible} alt="mundo posible" className="mundoPosible" />
                 <div className="left" id="importancia">
                     <div className="img-container">
                         <img src={running} alt="" />
                     </div>
                     <div className="text-container">
-                        <h1>Importancia de la Carrera</h1>
-                        <p>La Carrera 5K &quot;Ponte en mi Lugar, Corre por los Refugiados&quot; es un evento diseñado para destacar los derechos, necesidades y sueños de los refugiados. Al participar en esta carrera, estás contribuyendo a movilizar la voluntad política y los recursos necesarios para que los refugiados no sólo sobrevivan, sino que prosperen.</p>
+                        <h1>INCLUSIÓN</h1>
+                        <p>Permitir que las personas refugiadas se sientan parte de nuestras comunidades garantiza que puedan solicitar empleo, matricularse en las escuelas y continuar su educación y tener acceso a servicios, como la vivienda y la atención médica. Las personas refugiadas también necesitan estudiar y avanzar en la escuela, generar ingresos y llevar una vida saludable, como cualquier persona. </p>
                     </div>
                 </div>
                 <div className="right" id="refugiados-en-ecuador">
                     <div className="text-container">
-                        <h1>¿A dónde queremos llegar?</h1>
-                        <p>La exclusión es mucho más costosa que la inclusión. Las personas refugiadas no quieren subvenciones, sino oportunidades. También quieren impulsar la economía y hacer contribuciones positivas. De hecho, muchas de ellas no solo tienen ideas creativas, sino también la energía y el deseo de convertirse en agentes económicos activos, capaces de sostenerse por cuenta propia, al tiempo que alimentan la economía del país que les ha dado acogida. Solo hace falta darles la oportunidad.</p>
+                        <h1>SOLIDARIDAD</h1>
+                        <p>Sentirse apoyado y respaldados ofrece muchos beneficios. En el caso de las personas refugiadas, sentirse bienvenidas les permite apoyar a construir ese mundo posible. Las comunidades de acogida tienen la oportunidad de abrir sus puertas y sus corazones para que las personas refugiadas se sientan valoradas. </p>
                     </div>
                     <div className="img-container">
                         <img src={refugiado} alt="" />
                     </div>
                 </div>
-                <div className="left" id="dia-mundial-refugiado">
+                <div className="left" id="dia-mundial-2024">
                     <div className="img-container">
-                        <img src={calendar} alt="" />
+                        <img src={travel} alt="" />
                     </div>
+                    <div className="text-container">
+                        <h1>SOLUCIONES</h1>
+                        <p>Cada año, el número de personas forzadas a huir sigue aumentando. Son millones de vidas que siguen en limbo, sin saber si algún día podrán regresar a casa o ver a su familia. Todos y todas necesitamos paz, entendimiento y soluciones para poder construir un mundo posible.</p>
+                    </div>
+                </div>
+                <div className="right" id="dia-mundial-refugiado">
                     <div className="text-container">
                         <h1>¿Qué es el Día Mundial del Refugiado?</h1>
                         <p>El Día Mundial del Refugiado es un día internacional designado por las Naciones Unidas para honrar a los refugiados de todo el mundo. Se celebra cada año el 20 de junio para destacar la fuerza y el valor de las personas que se han visto obligadas a huir de su país de origen debido a conflictos o persecuciones.</p>
                     </div>
-                </div>
-                <div className="right" id="dia-mundial-2024">
-                    <div className="text-container">
-                        <h1>Día Mundial del Refugiado 2024</h1>
-                        <p>
-                            <u>
-                                <b>&quot;ESPERANZA LEJOS DEL HOGAR.</b>
-                                <br />
-                                Por un mundo inclusivo con las personas refugiadas&quot;.
-                            </u>
-                            <br />
-                            El Día Mundial del Refugiado de 2024 se centra en el poder de la inclusión y en las soluciones en favor de las personas refugiadas. Podemos hacer mucho más para reavivar la esperanza de las personas refugiadas y para ofrecerles más oportunidades mientras estén lejos de su hogar.
-                        </p>
-                    </div>
                     <div className="img-container">
-                        <img src={travel} alt="" />
-                    </div>
-                </div>
-                <div className="left" id="dia-historia">
-                    <div className="img-container">
-                        <img src={world} alt="" />
-                    </div>
-                    <div className="text-container">
-                        <h1>Historia del Día Mundial del Refugiado</h1>
-                        <p>El Día Mundial del Refugiado se celebra cada año el 20 de junio, un día dedicado a los refugiados de todo el mundo. La primera vez que se celebró a nivel mundial fue el 20 de junio de 2001, conmemorando el 50º aniversario de la Convención sobre el Estatuto de los Refugiados de 1951.</p>
+                        <img src={calendar} alt="" />
                     </div>
                 </div>
                 <div className="center center-last">
-                    <h1>Mas Info!</h1>
                     <div className="text-container">
-                        <p>¡Únete al circuito deportivo familiar! Si vas a asistir con toda tu familia, no te pierdas esta divertida actividad. Tendremos una serie de estaciones o etapas donde cada integrante de la familia debe completar desafíos físicos y recreativos adecuados para todas las edades. Al inicio de la carrera podrás inscribir a tu familia. ¡La familia que termine primero, recibirá un divertido premio!</p>
-                        <br />
-                        <br />
-                        <p>No olvides visitar la feria de emprendimientos. A lo largo de toda la carrera se tendrá una feria que tiene como objetivo promover y destacar los emprendimientos creados por personas refugiadas y migrantes, brindándoles un espacio para mostrar sus talentos, generar ingresos y establecer conexiones con la comunidad local. Se tendrá la venta de alimentos, bebidas, ropa, bloqueador solar, entre otras sorpresas</p>
+                        <h1>💡Consejos Útiles para el día de la Carrera</h1>
+                        <ul className="consejos">
+                            <li> ✓ La inscripción para participar en la carrera NO TIENEN NINGÚN COSTO.</li>
+                            <li> ✓ Llega al punto de partida a las 06:00 de la mañana para que tengas tiempo de registrarte y retirar tu número y camiseta de carrera en los stands habilitados en punto de partida. (Hasta agotar stock)</li>
+                            <li> ✓ El punto de partida es en la Av. Paseo Al Parque a la altura del Estadio Chucho Benítez. La partida será a las 7:00 de la mañana.</li>
+                            <li> ✓ No olvides guardar tu número hasta el final de la carrera, con el tendrás acceso a reclamar premios, tu medalla e hidratación.</li>
+                            <li> ✓ Las categorías habilitadas son: hombres (15 años en adelante), Mujeres (15 años en adelante ), Infantil-juvenil hombres (hasta 14 años) y Infantil-juvenil mujeres (hasta 14 años).</li>
+                            <li> ✓ Luego de registrarte debes hacerte el control de signos vitales en los stands habilitados.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
