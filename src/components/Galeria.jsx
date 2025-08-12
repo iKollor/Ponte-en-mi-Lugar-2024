@@ -5,7 +5,7 @@ import PropTypes from "prop-types";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSpinner } from "@fortawesome/free-solid-svg-icons";
 
-import video from "/assets/example2.mp4";
+import video from "/assets/preview.mp4";
 import bgImg from "/assets/gallery/2023/5.jpg";
 import Footer from "./Footer";
 
